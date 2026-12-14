@@ -1,0 +1,206 @@
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #EFE6D5;
+  color: #3D2B1F;
+  font-family: 'Quicksand', sans-serif;
+  line-height: 1.55;
+}
+
+/* Top Navigation Bar */
+.navbar {
+  background-color: #A8382B;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar a {
+  color: #FAF5EB;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 6px 16px;
+  border-radius: 20px;
+  transition: background-color 0.2s;
+}
+
+.navbar a:hover {
+  background-color: rgba(250, 245, 235, 0.15);
+}
+
+.navbar a.active {
+  background-color: #FAF5EB;
+  color: #A8382B;
+}
+
+/* Main Wrapper */
+.page-wrapper {
+  max-width: 900px;
+  margin: 28px auto 16px auto;
+  padding: 0 16px;
+}
+
+/* Unstretched Hero Banner (Home Page) */
+.hero-banner {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  border: 2px solid #C2A887;
+}
+
+/* Outer Warm Cream Journal Sheet Box */
+.journal-sheet {
+  background-color: #FAF5EB;
+  border: 2px dashed #C2A887;
+  border-radius: 18px;
+  padding: 32px 36px;
+}
+
+.journal-sheet h1,
+.journal-sheet h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  color: #A8382B;
+}
+
+.journal-sheet h1 {
+  font-size: 2.1rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 1.02rem;
+  color: #5C4332;
+  margin-bottom: 24px;
+}
+
+/* Home Page Inner Box with Pizza Box Logo */
+.welcome-inner-box {
+  background-color: #F5EDE0;
+  border: 1.5px dashed #C2A887;
+  border-radius: 14px;
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.pizza-box-logo {
+  width: 120px;
+  height: auto;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.welcome-inner-box ul {
+  padding-left: 20px;
+}
+
+.welcome-inner-box li {
+  margin-bottom: 8px;
+}
+
+/* Individual Pizza Recipe Cards */
+.pizza-card {
+  background-color: #FDF9F2;
+  border: 2px dashed #C2A887;
+  border-radius: 14px;
+  padding: 22px 26px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.pizza-card:last-child {
+  margin-bottom: 0;
+}
+
+.pizza-img {
+  width: 185px;
+  height: 185px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.pizza-info {
+  flex: 1;
+}
+
+.pizza-info h2 {
+  font-size: 1.55rem;
+  margin-bottom: 4px;
+}
+
+.vibe-text {
+  font-size: 0.96rem;
+  margin-bottom: 10px;
+}
+
+/* Ingredient Pills */
+.ingredients-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.pill {
+  background-color: #E6D5BC;
+  color: #4A3525;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 14px;
+}
+
+/* Ovenist Rating */
+.rating-line {
+  font-size: 0.95rem;
+  color: #4A3525;
+  margin-bottom: 12px;
+}
+
+/* Handwritten Diary Note Box */
+.diary-note-box {
+  background-color: #F5EDE0;
+  border: 1.5px dashed #C2A887;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 1.15rem;
+  color: #3D2B1F;
+}
+
+/* Footer Watermark */
+.diary-footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #7A604E;
+  margin: 18px 0 36px 0;
+}
+
+/* Responsive Mobile View */
+@media (max-width: 680px) {
+  .welcome-inner-box,
+  .pizza-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .ingredients-list {
+    justify-content: center;
+  }
+}
