@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact the Pizzeria - Ovenist's Diary</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .info-card,
+    .contact-form-card {
+      background-color: #FDF9F2;
+      border: 2px dashed #C2A887;
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .info-card h3,
+    .contact-form-card h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      color: #A8382B;
+      margin-bottom: 12px;
+      font-size: 1.3rem;
+    }
+    .info-item {
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+    .info-item b {
+      display: block;
+      color: #A8382B;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .contact-form-card label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+    .contact-form-card input[type="text"],
+    .contact-form-card input[type="email"],
+    .contact-form-card textarea {
+      width: 100%;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+      border: 1.5px solid #C2A887;
+      border-radius: 8px;
+      background-color: #FAF5EB;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 0.92rem;
+    }
+    .alignment-group {
+      background-color: #F5EDE0;
+      border: 1.5px dashed #C2A887;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+    .alignment-group p {
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+    .alignment-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+    .alignment-options label {
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-submit {
+      background-color: #A8382B;
+      color: #FAF5EB;
+      border: none;
+      padding: 11px 22px;
+      border-radius: 20px;
+      font-family: 'Quicksand', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      width: 100%;
+    }
+    .btn-submit:hover {
+      background-color: #8C2D22;
+    }
+    @media (max-width: 740px) {
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR -->
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="classics.html">Classics</a>
+    <a href="meat-lovers.html">Meat &amp; Sea</a>
+    <a href="veggie-garden.html">Garden</a>
+    <a href="weird-orders.html">Weird Combos</a>
+    <a href="toppings-guide.html">Oven Guide</a>
+    <a href="custom-pizza.html">Note Wall</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+
+  <main class="page-wrapper">
+    <div class="journal-sheet">
+      <h1>Counter Contact &amp; Check-In</h1>
+      <p class="subtitle">Have a tricky pizza riddle, a recipe suggestion, or just want to say hi? Pass a note across the counter.</p>
+
+      <div class="contact-layout">
+        <!-- LEFT SIDE: CLEAN PIZZERIA INFO (NO EMOJIS) -->
+        <div class="info-card">
+          <h3>Pizzeria Info</h3>
+
+          <div class="info-item">
+            <b>Location</b>
+            123 Brick Oven Lane, Pizza City
+          </div>
+
+          <div class="info-item">
+            <b>Kitchen Hours</b>
+            Mon &ndash; Sun: 12:00 PM &ndash; 10:00 PM
+          </div>
+
+          <div class="info-item">
+            <b>Direct Email</b>
+            ovenist@pizzacity.com
+          </div>
+
+          <div class="info-item">
+            <b>House Rule</b>
+            No pineapple shaming at the front counter.
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE: COUNTER CHECK-IN FORM -->
+        <div class="contact-form-card">
+          <h3>Send a Note to the Ovenist</h3>
+
+          <!-- Replace YOUR_FORMSPREE_ENDPOINT with your actual Formspree URL -->
+          <form action="https://formspree.io" method="POST">
+            <label for="senderName">Your Name:</label>
+            <input type="text" id="senderName" name="name" placeholder="Enter your name..." required>
+
+            <label for="senderEmail">Your Email:</label>
+            <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required>
+
+            <div class="alignment-group">
+              <p>Quick Vibe Check &mdash; Pick Your Pizza Alignment:</p>
+              <div class="alignment-options">
+                <label><input type="radio" name="alignment" value="Cheese Purist" checked> Cheese Purist</label>
+                <label><input type="radio" name="alignment" value="Chaos Goblin"> Chaos Goblin</label>
+                <label><input type="radio" name="alignment" value="Crust Fan"> Just Here for the Crust</label>
+              </div>
+            </div>
+
+            <label for="senderMessage">Your Message:</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message, riddle, or favorite topping combo..." required></textarea>
+
+            <button type="submit" class="btn-submit">Slide Note Across Counter</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="diary-footer">
+    Baked &amp; Coded by <b>@MJ</b> &bull; ICT Web Project
+  </footer>
+
+</body>
+</html>

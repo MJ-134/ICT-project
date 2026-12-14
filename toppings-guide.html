@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Oven &amp; Pantry Guide - Ovenist's Diary</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .oven-hero {
+      display: block;
+      width: 260px;
+      margin: 0 auto 18px auto;
+      border-radius: 12px;
+      border: 2px dashed #C2A887;
+    }
+    .pantry-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin: 22px 0;
+    }
+    .pantry-card {
+      background-color: #FDF9F2;
+      border: 2px dashed #C2A887;
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .pantry-card h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      color: #A8382B;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    .pantry-card ul {
+      padding-left: 18px;
+    }
+    .pantry-card li {
+      margin-bottom: 5px;
+    }
+    @media (max-width: 720px) {
+      .pantry-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR -->
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="classics.html">Classics</a>
+    <a href="meat-lovers.html">Meat &amp; Sea</a>
+    <a href="veggie-garden.html">Garden</a>
+    <a href="weird-orders.html">Weird Combos</a>
+    <a href="toppings-guide.html" class="active">Oven Guide</a>
+    <a href="custom-pizza.html">Note Wall</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="page-wrapper">
+    <div class="journal-sheet">
+      <h1>Chapter 5: The Ingredient Pantry &amp; Oven</h1>
+      <p class="subtitle">My personal cheat sheet for decoding tricky orders&mdash;because botanical fruits count as fruits, not veggies!</p>
+
+      <img src="images/oven.webp" alt="Pizza Oven" class="oven-hero">
+
+      <div class="pantry-grid">
+        <div class="pantry-card">
+          <h3>Meats &amp; Seafood</h3>
+          <ul>
+            <li>Pepperoni</li>
+            <li>Sausage</li>
+            <li>Bacon</li>
+            <li>Ham</li>
+            <li>Anchovy &amp; Shrimp</li>
+          </ul>
+        </div>
+
+        <div class="pantry-card">
+          <h3>Veggies &amp; Fungi</h3>
+          <ul>
+            <li>Mushroom (Fungus)</li>
+            <li>Onion</li>
+            <li>Basil</li>
+            <li>Corn &amp; Garlic</li>
+          </ul>
+        </div>
+
+        <div class="pantry-card">
+          <h3>Fruits (Tricky!)</h3>
+          <ul>
+            <li>Olive</li>
+            <li>Bell Pepper</li>
+            <li>Pineapple</li>
+            <li>Eggplant &amp; Tomato</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="diary-note-box">
+        <b>Quick Kitchen Reminders:</b><br>
+        1. <b>"Well Done" / Dark Crust:</b> Run the pizza through the oven <b>twice</b>.<br>
+        2. <b>Standard Cut:</b> Always slice into <b>6 pieces</b> unless a customer asks for 4 or 8.<br>
+        3. <b>Neatness Count:</b> 3 toppings per slice (18 total) keeps the pie looking tidy.
+      </div>
+    </div>
+  </main>
+
+  <footer class="diary-footer">
+    Baked &amp; Coded by <b>@MJ</b> &bull; ICT Web Project
+  </footer>
+
+</body>
+</html>
